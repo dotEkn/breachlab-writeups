@@ -1,11 +1,24 @@
 # Level 1 - First Contact
 
-Welcome! You've just SSH'd into Ghost0. The objective is to find the password for Ghost1.
+---
 
-When you jump into a new environment, the first thing to do is check your surroundings - we do this by ``ls``
+Welcome! You've just SSH'd into Ghost0. The objective is to locate the credential for the next user.
 
-Here you'll see some files, take a peek and see what's inside. Have a look around and get comfortable with the tools given.
+When entering a new environment, the first step is always enumeration. Start by inspecting your surroundings and identifying available files.
 
-Hints for some tools: ``cd, ls, cat``.
+Take a look around and inspect the contents carefully. Familiarize yourself with the tools available to you.
+
+Helpful tools:
+- `ls`
+- `cd`
+- `cat`
+
+Pay attention to:
+- filenames
+- hidden clues
+- readable content
+- anything that appears out of place
 
 Did you find anything interesting?
+
+---
