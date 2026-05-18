@@ -15,13 +15,13 @@ The goal is to document methodology and learning - not provide direct solutions.
 
 # Important
 
-This repository intentionally does NOT contain:
+This repository intentionally **EXCLUDES**:
 - Flags
 - Passwords
 - Credentials
 - Complete challenge solutions
 - Weaponized exploits
-- direct answer spoilers
+- Direct answer spoilers
 
 All content is technique-focused and intended for educational purposes.
 
@@ -30,6 +30,7 @@ The learning process matters more than the flag itself.
 ---
 
 # Repository Structure
+
 ```text
 Ghost/
 Phantom/
@@ -45,6 +46,9 @@ Prism/
 Venom/
 Flux/
 ```
+
+Each directory contains methodology-focused notes, analysis, and obvservations related to the corresponding challenge.
+
 ---
 
 # Credit
